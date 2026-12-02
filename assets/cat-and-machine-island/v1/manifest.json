@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "cat-and-machine-island",
+  "version": "v1",
+  "title_zh": "集合啦！猫与小机岛",
+  "created_date": "2026-12-03",
+  "repository_path": "assets/cat-and-machine-island/v1",
+  "path_base": ".",
+  "rendering": {
+    "preserve_aspect_ratio": true,
+    "icon_background_zh": "保留实色圆角底块，底块之外为透明区域。",
+    "alpha_note_zh": "原图有轻微 alpha 残留：部分角落像素 alpha 为 1，部分底块中心像素为 253 或 254；未做二次透明度清理。",
+    "image_processing_zh": "原始 PNG 直接保留，未二次缩放或压缩。"
+  },
+  "access": {
+    "repository_visibility": "public",
+    "repository_url": "https://github.com/kirpearlzayneowo-afk/cat-island-assets",
+    "recommended_method_zh": "可匿名下载公开原图或 clone 仓库后复制本目录；实际网站建议将素材随项目静态资源发布。GitHub blob 页面是 HTML 浏览页，不是 PNG 文件地址。",
+    "raw_base_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/v1/",
+    "unauthenticated_raw_hotlink_supported": true
+  },
+  "provenance": {
+    "generator": "Codex built-in imagegen",
+    "style_reference_zh": "用户提供的标题和手机图标风格参考，参考截图不包含在本目录。",
+    "auxiliary_reference": "https://github.com/lifeodyssey/animal-island-ui-tailwind",
+    "auxiliary_prompt_reference": "https://github.com/lifeodyssey/animal-island-ui-tailwind/blob/main/docs/artwork/phone-icons-prompt.txt",
+    "method_zh": "使用 imagegen 重新生成，未提取参考仓库图集。"
+  },
+  "supporting_files": [
+    {
+      "path": "README.md",
+      "label_zh": "使用说明"
+    },
+    {
+      "path": "preview.html",
+      "label_zh": "本地预览"
+    },
+    {
+      "path": "prompts.txt",
+      "label_zh": "生成提示词"
+    }
+  ],
+  "assets": [
+    {
+      "id": "title",
+      "label_zh": "集合啦！猫与小机岛",
+      "path": "title.png",
+      "role": "title",
+      "mime_type": "image/png",
+      "width_px": 1752,
+      "height_px": 897,
+      "size_bytes": 1138456,
+      "sha256": "6fc37e078511de93ba46a8a3b38c98f66eb6642318277a31d5ad6bffeadfc451",
+      "has_alpha_channel": true
+    },
+    {
+      "id": "home",
+      "label_zh": "首页",
+      "path": "icons/home.png",
+      "role": "icon",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1184556,
+      "sha256": "28a86dee1f84509dfe9d81bf9fa5432db08805930f493d90e111c885c0dc4e8d",
+      "has_alpha_channel": true
+    },
+    {
+      "id": "chat",
+      "label_zh": "聊天",
+      "path": "icons/chat.png",
+      "role": "icon",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1264168,
+      "sha256": "be147440d8d9a8c51fb54904f7560b526a0de1ef759be6e15e721f0de9fbb110",
+      "has_alpha_channel": true
+    },
+    {
+      "id": "diary",
+      "label_zh": "日记",
+      "path": "icons/diary.png",
+      "role": "icon",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1242172,
+      "sha256": "32db84da72f970252c9eea65bca6a2558b5fc95b410319fc31637c26412b79f0",
+      "has_alpha_channel": true
+    },
+    {
+      "id": "gallery",
+      "label_zh": "相册",
+      "path": "icons/gallery.png",
+      "role": "icon",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1084557,
+      "sha256": "763c7b9696faaf8f1c3b901f9b7ac0d63d94e954f57af66b1ffbf92d1156566e",
+      "has_alpha_channel": true
+    },
+    {
+      "id": "mail",
+      "label_zh": "邮件",
+      "path": "icons/mail.png",
+      "role": "icon",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1322733,
+      "sha256": "a6a7132baf92a25f4664bf17669bbe3a684fade8b9ac2c174368ae918fd5f6ff",
+      "has_alpha_channel": true
+    },
+    {
+      "id": "calendar",
+      "label_zh": "日历",
+      "path": "icons/calendar.png",
+      "role": "icon",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1218236,
+      "sha256": "65bc271a527171de16c89be8e40982272da468f4da34d6236236017309be0df4",
+      "has_alpha_channel": true
+    },
+    {
+      "id": "music",
+      "label_zh": "音乐",
+      "path": "icons/music.png",
+      "role": "icon",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1297141,
+      "sha256": "72ff953d50d5be754c620bb90f0819c00549c0820077ab4e208a7aa0121c2abc",
+      "has_alpha_channel": true
+    },
+    {
+      "id": "settings",
+      "label_zh": "设置",
+      "path": "icons/settings.png",
+      "role": "icon",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1017457,
+      "sha256": "54e8b592f8441764e9187741bfa102519fb51dc9d790d5f970ecb4e4cb44cb5d",
+      "has_alpha_channel": true
+    }
+  ]
+}

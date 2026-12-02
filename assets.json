@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "title_zh": "猫与小机岛 · 素材目录",
+  "repository": "https://github.com/kirpearlzayneowo-afk/cat-island-assets",
+  "branch": "main",
+  "path_base": ".",
+  "description_zh": "12 张 PNG 的公开原图地址、尺寸、字节数和 SHA-256。相对路径以仓库根目录为基准。",
+  "assets": [
+    {
+      "id": "title",
+      "label_zh": "集合啦！猫与小机岛",
+      "path": "assets/cat-and-machine-island/v1/title.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/v1/title.png",
+      "mime_type": "image/png",
+      "width_px": 1752,
+      "height_px": 897,
+      "size_bytes": 1138456,
+      "sha256": "6fc37e078511de93ba46a8a3b38c98f66eb6642318277a31d5ad6bffeadfc451"
+    },
+    {
+      "id": "icon-home",
+      "label_zh": "首页",
+      "path": "assets/cat-and-machine-island/v1/icons/home.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/v1/icons/home.png",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1184556,
+      "sha256": "28a86dee1f84509dfe9d81bf9fa5432db08805930f493d90e111c885c0dc4e8d"
+    },
+    {
+      "id": "icon-chat",
+      "label_zh": "聊天",
+      "path": "assets/cat-and-machine-island/v1/icons/chat.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/v1/icons/chat.png",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1264168,
+      "sha256": "be147440d8d9a8c51fb54904f7560b526a0de1ef759be6e15e721f0de9fbb110"
+    },
+    {
+      "id": "icon-diary",
+      "label_zh": "日记",
+      "path": "assets/cat-and-machine-island/v1/icons/diary.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/v1/icons/diary.png",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1242172,
+      "sha256": "32db84da72f970252c9eea65bca6a2558b5fc95b410319fc31637c26412b79f0"
+    },
+    {
+      "id": "icon-gallery",
+      "label_zh": "相册",
+      "path": "assets/cat-and-machine-island/v1/icons/gallery.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/v1/icons/gallery.png",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1084557,
+      "sha256": "763c7b9696faaf8f1c3b901f9b7ac0d63d94e954f57af66b1ffbf92d1156566e"
+    },
+    {
+      "id": "icon-mail",
+      "label_zh": "邮件",
+      "path": "assets/cat-and-machine-island/v1/icons/mail.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/v1/icons/mail.png",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1322733,
+      "sha256": "a6a7132baf92a25f4664bf17669bbe3a684fade8b9ac2c174368ae918fd5f6ff"
+    },
+    {
+      "id": "icon-calendar",
+      "label_zh": "日历",
+      "path": "assets/cat-and-machine-island/v1/icons/calendar.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/v1/icons/calendar.png",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1218236,
+      "sha256": "65bc271a527171de16c89be8e40982272da468f4da34d6236236017309be0df4"
+    },
+    {
+      "id": "icon-music",
+      "label_zh": "音乐",
+      "path": "assets/cat-and-machine-island/v1/icons/music.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/v1/icons/music.png",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1297141,
+      "sha256": "72ff953d50d5be754c620bb90f0819c00549c0820077ab4e208a7aa0121c2abc"
+    },
+    {
+      "id": "icon-settings",
+      "label_zh": "设置",
+      "path": "assets/cat-and-machine-island/v1/icons/settings.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/v1/icons/settings.png",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1017457,
+      "sha256": "54e8b592f8441764e9187741bfa102519fb51dc9d790d5f970ecb4e4cb44cb5d"
+    },
+    {
+      "id": "palm-island-day",
+      "label_zh": "白天椰树小岛",
+      "path": "assets/cat-and-machine-island/day-night-v1/palm-island-day.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/day-night-v1/palm-island-day.png",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 629807,
+      "sha256": "74451e5a921dcf897a311d42980978c219ff6d786fb23a2ff4482c9d37d9f3cc"
+    },
+    {
+      "id": "palm-island-night",
+      "label_zh": "夜晚椰树小岛",
+      "path": "assets/cat-and-machine-island/day-night-v1/palm-island-night.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/day-night-v1/palm-island-night.png",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 636602,
+      "sha256": "a8f08cb927ab5aca6a8ded214bc1b5fd138d46c766d7d15d5696ffb66e98ef8c"
+    },
+    {
+      "id": "palette-card",
+      "label_zh": "日夜配色卡",
+      "path": "assets/cat-and-machine-island/day-night-v1/palette-card.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/day-night-v1/palette-card.png",
+      "mime_type": "image/png",
+      "width_px": 1680,
+      "height_px": 1370,
+      "size_bytes": 130784,
+      "sha256": "785089a72c80cdb147660c829c8c04708b131b2a83454ab3efe177f92cd4f498"
+    }
+  ],
+  "supporting_files": {
+    "v1_readme": "assets/cat-and-machine-island/v1/README.md",
+    "v1_manifest": "assets/cat-and-machine-island/v1/manifest.json",
+    "theme_readme": "assets/cat-and-machine-island/day-night-v1/README.md",
+    "palette": "assets/cat-and-machine-island/day-night-v1/palette.json",
+    "palette_card_svg": "assets/cat-and-machine-island/day-night-v1/palette-card.svg",
+    "theme_css": "assets/cat-and-machine-island/day-night-v1/theme.css",
+    "theme_js": "assets/cat-and-machine-island/day-night-v1/theme.js"
+  },
+  "provenance_zh": "标题、图标和日夜小岛由 Codex 内置 imagegen 生成；色卡以采样颜色绘制。各版本目录保留生成提示词和配色说明，用户原始参考截图不随仓库分发。"
+}

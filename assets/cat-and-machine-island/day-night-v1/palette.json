@@ -1,0 +1,531 @@
+{
+  "schema_version": 1,
+  "id": "cat-and-machine-island-day-night",
+  "version": "v1",
+  "date": "2026-12-03",
+  "repository_path": "assets/cat-and-machine-island/day-night-v1",
+  "description_zh": "壁纸取色与可读性调整后的网页语义色；两者分开记录。",
+  "sampling": {
+    "source_zh": {
+      "day": "用户提供的白天椰树小岛壁纸",
+      "night": "用户提供的夜晚椰树小岛壁纸"
+    },
+    "source_dimensions_px": [
+      590,
+      1280
+    ],
+    "method_zh": "先目视识别区域，再每隔 3 像素采样；按每通道 5-bit 分桶，在区域内主色桶中选实际出现最多的 RGB。排除底部水印区域；不追逐 JPEG 边缘杂色。",
+    "region_coordinates": "[left, top, right, bottom] in source pixels",
+    "caution_zh": "这是所给 JPEG 的代表色，包含图片本身的色调与压缩影响，不是原作者的精确源色板。参考原图和水印不随本包分发。"
+  },
+  "sampled": {
+    "day": [
+      {
+        "id": "sky",
+        "label_zh": "天空",
+        "hex": "#F7F3E7",
+        "source_region_px": [
+          20,
+          20,
+          570,
+          190
+        ]
+      },
+      {
+        "id": "sea",
+        "label_zh": "海水",
+        "hex": "#89CDD6",
+        "source_region_px": [
+          20,
+          1135,
+          570,
+          1190
+        ]
+      },
+      {
+        "id": "leaf",
+        "label_zh": "深椰叶",
+        "hex": "#308F2B",
+        "source_region_px": [
+          175,
+          735,
+          435,
+          820
+        ]
+      },
+      {
+        "id": "leaf-light",
+        "label_zh": "亮椰叶",
+        "hex": "#3F9F31",
+        "source_region_px": [
+          290,
+          680,
+          350,
+          725
+        ]
+      },
+      {
+        "id": "trunk",
+        "label_zh": "树干",
+        "hex": "#C38C3A",
+        "source_region_px": [
+          289,
+          870,
+          326,
+          923
+        ]
+      },
+      {
+        "id": "grass",
+        "label_zh": "草岛",
+        "hex": "#3BA948",
+        "source_region_px": [
+          200,
+          956,
+          390,
+          1031
+        ]
+      },
+      {
+        "id": "sand",
+        "label_zh": "沙岸",
+        "hex": "#EBAF71",
+        "source_region_px": [
+          215,
+          1046,
+          389,
+          1065
+        ]
+      },
+      {
+        "id": "shadow",
+        "label_zh": "岛影",
+        "hex": "#1D9BB2",
+        "source_region_px": [
+          220,
+          1073,
+          390,
+          1096
+        ]
+      }
+    ],
+    "night": [
+      {
+        "id": "sky",
+        "label_zh": "天空",
+        "hex": "#2D2C4E",
+        "source_region_px": [
+          20,
+          20,
+          570,
+          190
+        ]
+      },
+      {
+        "id": "sea",
+        "label_zh": "海水",
+        "hex": "#1B605B",
+        "source_region_px": [
+          20,
+          1135,
+          570,
+          1190
+        ]
+      },
+      {
+        "id": "leaf",
+        "label_zh": "深椰叶",
+        "hex": "#316C32",
+        "source_region_px": [
+          175,
+          735,
+          435,
+          820
+        ]
+      },
+      {
+        "id": "leaf-light",
+        "label_zh": "亮椰叶",
+        "hex": "#367735",
+        "source_region_px": [
+          290,
+          680,
+          350,
+          725
+        ]
+      },
+      {
+        "id": "trunk",
+        "label_zh": "树干",
+        "hex": "#8A7438",
+        "source_region_px": [
+          289,
+          870,
+          326,
+          923
+        ]
+      },
+      {
+        "id": "grass",
+        "label_zh": "草岛",
+        "hex": "#3C7F4C",
+        "source_region_px": [
+          200,
+          956,
+          390,
+          1031
+        ]
+      },
+      {
+        "id": "sand",
+        "label_zh": "沙岸",
+        "hex": "#A48157",
+        "source_region_px": [
+          215,
+          1046,
+          389,
+          1065
+        ]
+      },
+      {
+        "id": "shadow",
+        "label_zh": "岛影",
+        "hex": "#266783",
+        "source_region_px": [
+          220,
+          1073,
+          390,
+          1096
+        ]
+      },
+      {
+        "id": "star",
+        "label_zh": "淡星",
+        "hex": "#383854",
+        "source_region_px": [
+          70,
+          245,
+          110,
+          290
+        ]
+      }
+    ]
+  },
+  "ui_tokens": {
+    "light": [
+      {
+        "id": "background",
+        "css_variable": "--island-background",
+        "label_zh": "页面背景",
+        "hex": "#F7F3E7",
+        "origin": "sampled sky"
+      },
+      {
+        "id": "surface",
+        "css_variable": "--island-surface",
+        "label_zh": "内容底色",
+        "hex": "#FFFCF4",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "surface-raised",
+        "css_variable": "--island-surface-raised",
+        "label_zh": "浮层底色",
+        "hex": "#FFFFFF",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "text",
+        "css_variable": "--island-text",
+        "label_zh": "正文",
+        "hex": "#403A2F",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "text-muted",
+        "css_variable": "--island-text-muted",
+        "label_zh": "次要正文",
+        "hex": "#625A4B",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "accent",
+        "css_variable": "--island-accent",
+        "label_zh": "主按钮",
+        "hex": "#286B3C",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "on-accent",
+        "css_variable": "--island-on-accent",
+        "label_zh": "主按钮文字",
+        "hex": "#FFFFFF",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "border",
+        "css_variable": "--island-border",
+        "label_zh": "边界",
+        "hex": "#8B8069",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "link",
+        "css_variable": "--island-link",
+        "label_zh": "链接",
+        "hex": "#21603A",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "focus",
+        "css_variable": "--island-focus",
+        "label_zh": "键盘焦点",
+        "hex": "#8A4A00",
+        "origin": "adjusted for UI readability"
+      }
+    ],
+    "dark": [
+      {
+        "id": "background",
+        "css_variable": "--island-background",
+        "label_zh": "页面背景",
+        "hex": "#2D2C4E",
+        "origin": "sampled sky"
+      },
+      {
+        "id": "surface",
+        "css_variable": "--island-surface",
+        "label_zh": "内容底色",
+        "hex": "#363653",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "surface-raised",
+        "css_variable": "--island-surface-raised",
+        "label_zh": "浮层底色",
+        "hex": "#41415E",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "text",
+        "css_variable": "--island-text",
+        "label_zh": "正文",
+        "hex": "#F7F3E7",
+        "origin": "sampled day sky reused for readable text"
+      },
+      {
+        "id": "text-muted",
+        "css_variable": "--island-text-muted",
+        "label_zh": "次要正文",
+        "hex": "#D5D3E1",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "accent",
+        "css_variable": "--island-accent",
+        "label_zh": "主按钮",
+        "hex": "#B3DFB5",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "on-accent",
+        "css_variable": "--island-on-accent",
+        "label_zh": "主按钮文字",
+        "hex": "#183B2E",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "border",
+        "css_variable": "--island-border",
+        "label_zh": "边界",
+        "hex": "#9293AF",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "link",
+        "css_variable": "--island-link",
+        "label_zh": "链接",
+        "hex": "#C4E9BC",
+        "origin": "adjusted for UI readability"
+      },
+      {
+        "id": "focus",
+        "css_variable": "--island-focus",
+        "label_zh": "键盘焦点",
+        "hex": "#F5D493",
+        "origin": "adjusted for UI readability"
+      }
+    ]
+  },
+  "contrast_checks": [
+    {
+      "mode": "light",
+      "foreground": "text",
+      "background": "background",
+      "ratio": 10.15,
+      "minimum": 4.5
+    },
+    {
+      "mode": "light",
+      "foreground": "text",
+      "background": "surface",
+      "ratio": 10.99,
+      "minimum": 4.5
+    },
+    {
+      "mode": "light",
+      "foreground": "text",
+      "background": "surface-raised",
+      "ratio": 11.26,
+      "minimum": 4.5
+    },
+    {
+      "mode": "light",
+      "foreground": "text-muted",
+      "background": "background",
+      "ratio": 6.14,
+      "minimum": 4.5
+    },
+    {
+      "mode": "light",
+      "foreground": "text-muted",
+      "background": "surface",
+      "ratio": 6.64,
+      "minimum": 4.5
+    },
+    {
+      "mode": "light",
+      "foreground": "text-muted",
+      "background": "surface-raised",
+      "ratio": 6.81,
+      "minimum": 4.5
+    },
+    {
+      "mode": "light",
+      "foreground": "link",
+      "background": "background",
+      "ratio": 6.76,
+      "minimum": 4.5
+    },
+    {
+      "mode": "light",
+      "foreground": "link",
+      "background": "surface",
+      "ratio": 7.32,
+      "minimum": 4.5
+    },
+    {
+      "mode": "light",
+      "foreground": "link",
+      "background": "surface-raised",
+      "ratio": 7.5,
+      "minimum": 4.5
+    },
+    {
+      "mode": "light",
+      "foreground": "on-accent",
+      "background": "accent",
+      "ratio": 6.44,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "foreground": "text",
+      "background": "background",
+      "ratio": 11.97,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "foreground": "text",
+      "background": "surface",
+      "ratio": 10.46,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "foreground": "text",
+      "background": "surface-raised",
+      "ratio": 8.83,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "foreground": "text-muted",
+      "background": "background",
+      "ratio": 9,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "foreground": "text-muted",
+      "background": "surface",
+      "ratio": 7.87,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "foreground": "text-muted",
+      "background": "surface-raised",
+      "ratio": 6.64,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "foreground": "link",
+      "background": "background",
+      "ratio": 9.94,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "foreground": "link",
+      "background": "surface",
+      "ratio": 8.69,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "foreground": "link",
+      "background": "surface-raised",
+      "ratio": 7.34,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "foreground": "on-accent",
+      "background": "accent",
+      "ratio": 8.3,
+      "minimum": 4.5
+    }
+  ],
+  "art": {
+    "day": "./palm-island-day.png",
+    "night": "./palm-island-night.png"
+  },
+  "theme_behavior": {
+    "default": "system",
+    "preferences": [
+      "system",
+      "light",
+      "dark"
+    ],
+    "live_system_changes": true,
+    "storage_key": "cat-machine-island.theme.v1",
+    "storage_failure": "Continue with in-memory preference; CSS media-query fallback remains available."
+  },
+  "references": [
+    {
+      "title": "MDN prefers-color-scheme",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme"
+    },
+    {
+      "title": "MDN MediaQueryList change event",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/MediaQueryList/change_event"
+    },
+    {
+      "title": "MDN localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+    }
+  ]
+}

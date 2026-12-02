@@ -1,0 +1,101 @@
+/* Portable theme tokens. Image URLs are relative to THIS CSS file. */
+:root {
+  color-scheme: light;
+  --island-background: #F7F3E7;
+  --island-surface: #FFFCF4;
+  --island-surface-raised: #FFFFFF;
+  --island-text: #403A2F;
+  --island-text-muted: #625A4B;
+  --island-accent: #286B3C;
+  --island-on-accent: #FFFFFF;
+  --island-border: #8B8069;
+  --island-link: #21603A;
+  --island-focus: #8A4A00;
+  --island-sky: #F7F3E7;
+  --island-sea: #89CDD6;
+  --island-leaf: #308F2B;
+  --island-leaf-light: #3F9F31;
+  --island-trunk: #C38C3A;
+  --island-grass: #3BA948;
+  --island-sand: #EBAF71;
+  --island-shadow: #1D9BB2;
+  --island-star: transparent;
+  --island-scene-image: url("./palm-island-day.png");
+}
+/* No JavaScript is needed for the system default. Explicit light wins. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-island-theme="light"]) {
+    color-scheme: dark;
+    --island-background: #2D2C4E;
+    --island-surface: #363653;
+    --island-surface-raised: #41415E;
+    --island-text: #F7F3E7;
+    --island-text-muted: #D5D3E1;
+    --island-accent: #B3DFB5;
+    --island-on-accent: #183B2E;
+    --island-border: #9293AF;
+    --island-link: #C4E9BC;
+    --island-focus: #F5D493;
+    --island-sky: #2D2C4E;
+    --island-sea: #1B605B;
+    --island-leaf: #316C32;
+    --island-leaf-light: #367735;
+    --island-trunk: #8A7438;
+    --island-grass: #3C7F4C;
+    --island-sand: #A48157;
+    --island-shadow: #266783;
+    --island-star: #383854;
+    --island-scene-image: url("./palm-island-night.png");
+  }
+}
+:root[data-island-theme="dark"] {
+  color-scheme: dark;
+  --island-background: #2D2C4E;
+  --island-surface: #363653;
+  --island-surface-raised: #41415E;
+  --island-text: #F7F3E7;
+  --island-text-muted: #D5D3E1;
+  --island-accent: #B3DFB5;
+  --island-on-accent: #183B2E;
+  --island-border: #9293AF;
+  --island-link: #C4E9BC;
+  --island-focus: #F5D493;
+  --island-sky: #2D2C4E;
+  --island-sea: #1B605B;
+  --island-leaf: #316C32;
+  --island-leaf-light: #367735;
+  --island-trunk: #8A7438;
+  --island-grass: #3C7F4C;
+  --island-sand: #A48157;
+  --island-shadow: #266783;
+  --island-star: #383854;
+  --island-scene-image: url("./palm-island-night.png");
+}
+.island-theme-scope {
+  color: var(--island-text);
+  background-color: var(--island-background);
+}
+.island-scene {
+  aspect-ratio: 4 / 3;
+  background-color: var(--island-sky);
+  background-image: var(--island-scene-image);
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  border-radius: 24px;
+}
+.island-theme-scope :focus-visible {
+  outline: 3px solid var(--island-focus);
+  outline-offset: 4px;
+}
+/* Only this package's elements are affected by the motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  .island-theme-scope,
+  .island-theme-scope *,
+  .island-theme-scope *::before,
+  .island-theme-scope *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,33 @@
+猫与小机岛 · 日夜椰子树素材提示词
+2026-12-03（北京时间）
+生成工具：内置 imagegen
+
+日间版：以用户提供的白天壁纸作造型与配色参考，重新生成透明 PNG。
+夜间版：以新生成的日间 PNG 为编辑目标，夜间壁纸仅作色彩参考，保留构图并改变配色。
+本目录不包含用户提供的参考截图。
+
+DAY / palm-island-day.png
+
+Use case: stylized-concept.
+Asset type: clear transparent PNG website decoration, one coconut palm growing on a tiny island, DAYTIME variant.
+Reference image 1 is a shape and flat-color style reference only. Make a freshly drawn, crisp high-resolution illustration of the palm AND its small grassy island base, isolated with genuine transparent alpha. This is not a photograph restoration or a wallpaper reproduction.
+Match the reference's cheerful, very simple flat geometric Animal Crossing-like picture-book artwork: a broad asymmetrical fan of about 7 large green pointed palm leaves, one tall leaf reaching upward, 2 or 3 subtly different hard-edged leaf green color planes; a short gently curved golden ochre trunk with 2 broad tan bands and two small ochre coconuts below the leaves. The trunk emerges from one low rounded grassy dome. The grass has about 5 to 7 sparse lime-green / yellow-green triangular patches, a few pointed grass tips near the trunk, and a scalloped warm sandy-orange lower edge. A restrained small flat teal contact ellipse immediately under the island is okay; no distant sea.
+Palette must closely follow the source DAY reference: saturated leaf greens, cheerful grass green, yellow-lime triangles, warm golden trunk and sandy orange, turquoise contact shadow.
+Front-facing friendly stylized silhouette, compact vertically oriented composition on a square canvas, full fronds and base visible, equal clean generous margins, subject about 82% of canvas height. Crisp bold cut-paper-like solid shapes, flat uniform color fills, only a few sharply bounded darker planes. No gradients, fuzzy shading, texture, grain, blur, glossy 3D, realistic rendering or thick outline. It should feel like the original flat wallpaper pictogram, newly drawn sharply for a website. Render large, ideally 2048px square.
+The island and palm are the ONLY subject. No sky, large water area, cream rectangle, horizon, stars, sun, text, lettering, watermark, logo, extra plants, border or app tile. Full genuine transparent background, clean antialiased edges with no colored halo or speckles. Make all color-filled shapes fully opaque and keep the surrounding space transparent.
+
+NIGHT / palm-island-night.png
+
+Use case: precise-object-edit / color variant.
+Edit target: reference image 1, the newly generated transparent coconut-palm island. Reference image 2 is a NIGHTTIME COLOR REFERENCE ONLY, not an edit target.
+Create the matching NIGHTTIME PNG of the SAME palm island. Keep the exact subject, square canvas, framing, scale, positions, silhouette, leaf count, leaf edges, trunk shape, two coconuts, grass outline, triangular patch positions, sandy edge and contact ellipse of image 1. Do not redraw, move, add or remove any element. Change ONLY the color fills to the muted night palette from reference 2.
+Use these sampled night colors as guidance:
+darker leaf plane #316C32; lighter leaf plane #367735;
+grassy island #3C7F4C;
+trunk golden brown #8A7438, with its existing bands using a slightly lighter muted ochre;
+sandy rim #A48157;
+small contact ellipse #266783.
+Existing lime triangular patches should become the muted yellow-green seen in the night reference. Preserve clear distinctions between the different hard-edge planes while keeping the entire illustration calm and subdued.
+Retain crisp flat geometric 2D fills and clean edges. No new texture, no blur, no new lighting, no gradient, no glows. Recolor existing shape interiors; do NOT make the island itself translucent and do NOT place a purple overlay over the canvas.
+Genuine transparent background and transparent gaps between leaves, matching original alpha outside the subject. NO purple sky, large ocean background, stars, wallpaper, text, watermarks, labels, tile or border. This is solely a night-color twin of reference 1 for a website theme switch.
+

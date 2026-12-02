@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>猫与小机岛 · 日夜配色参考</title>
+  <script src="./theme.js"></script>
+  <link rel="stylesheet" href="./theme.css">
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:system-ui,"Microsoft YaHei",sans-serif;line-height:1.6}
+    main{max-width:1100px;margin:auto;padding:32px 20px 60px}header{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:24px}
+    h1{font-size:clamp(22px,4vw,32px);margin:0}h2{font-size:18px;margin:0 0 16px}.eyebrow{font-size:13px;letter-spacing:.08em;color:var(--island-text-muted);margin:0 0 6px}
+    p{margin:10px 0;color:var(--island-text-muted)}a{color:var(--island-link)}button{font:inherit;cursor:pointer;padding:9px 17px;border-radius:999px;border:1px solid var(--island-border);background:var(--island-surface);color:var(--island-text)}
+    button[aria-pressed="true"]{background:var(--island-accent);color:var(--island-on-accent);border-color:var(--island-accent)}.choices{display:flex;gap:8px;flex-wrap:wrap}.status{font-size:13px;min-height:1.6em}
+    .layout{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;align-items:start}.panel{background:var(--island-surface);border:1px solid var(--island-border);border-radius:26px;padding:22px}
+    .island-scene{border:1px solid var(--island-border)}.caption{font-size:13px;margin-bottom:0}.palettes{display:grid;gap:20px}.palette-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}
+    .palette-grid li{font-size:13px;min-width:0}.swatch{display:block;height:44px;border-radius:10px;border:1px solid var(--island-border);margin-bottom:5px}code{display:block;font-size:11px;font-family:ui-monospace,monospace;color:var(--island-text-muted)}
+    .note{margin-top:24px}.sample{margin-top:18px;padding:16px;background:var(--island-surface-raised);border-radius:16px}.sample button{margin-top:8px;background:var(--island-accent);color:var(--island-on-accent);border-color:var(--island-accent)}
+    @media(max-width:760px){main{padding:22px 14px 40px}.layout{grid-template-columns:1fr}.panel{padding:18px}}
+  </style>
+</head>
+<body class="island-theme-scope">
+<main>
+  <header>
+    <div><p class="eyebrow">猫与小机岛 · 日夜主题参考</p><h1>一座小岛，两种光线</h1><p>从壁纸提取的颜色，以及适合网页阅读的正文与底色。</p></div>
+    <div><div class="choices" role="group" aria-label="配色模式"><button type="button" data-island-theme-choice="system">跟随系统</button><button type="button" data-island-theme-choice="light">白天</button><button type="button" data-island-theme-choice="dark">夜晚</button></div><p class="status" data-island-theme-status role="status">CSS 跟随系统</p></div>
+  </header>
+  <noscript><p>未启用 JavaScript 时仍由 CSS 跟随系统；手动选择需要 JavaScript。</p></noscript>
+  <div class="layout">
+    <section class="panel"><h2>椰树小岛</h2><div class="island-scene" role="img" aria-label="随当前主题切换的椰树小岛插画"></div><p class="caption">图片与页面主题一起切换。插画文件应与本页放在同一目录。</p><div class="sample"><strong>正文与内容卡片</strong><p>字色单独调整，保持奶油纸上的深棕文字、夜色里的柔亮文字。</p><a href="./palette.json">查看颜色数据</a><br><button type="button" onclick="window.IslandTheme.setPreference('system')">恢复跟随系统</button></div></section>
+    <div class="palettes"><section class="panel"><h2>白天 · 壁纸采样色</h2><ul class="palette-grid"><li><span class="swatch" style="background:#F7F3E7"></span><span>天空<code>#F7F3E7</code></span></li><li><span class="swatch" style="background:#89CDD6"></span><span>海水<code>#89CDD6</code></span></li><li><span class="swatch" style="background:#308F2B"></span><span>深椰叶<code>#308F2B</code></span></li><li><span class="swatch" style="background:#3F9F31"></span><span>亮椰叶<code>#3F9F31</code></span></li><li><span class="swatch" style="background:#C38C3A"></span><span>树干<code>#C38C3A</code></span></li><li><span class="swatch" style="background:#3BA948"></span><span>草岛<code>#3BA948</code></span></li><li><span class="swatch" style="background:#EBAF71"></span><span>沙岸<code>#EBAF71</code></span></li><li><span class="swatch" style="background:#1D9BB2"></span><span>岛影<code>#1D9BB2</code></span></li></ul></section><section class="panel"><h2>夜晚 · 壁纸采样色</h2><ul class="palette-grid"><li><span class="swatch" style="background:#2D2C4E"></span><span>天空<code>#2D2C4E</code></span></li><li><span class="swatch" style="background:#1B605B"></span><span>海水<code>#1B605B</code></span></li><li><span class="swatch" style="background:#316C32"></span><span>深椰叶<code>#316C32</code></span></li><li><span class="swatch" style="background:#367735"></span><span>亮椰叶<code>#367735</code></span></li><li><span class="swatch" style="background:#8A7438"></span><span>树干<code>#8A7438</code></span></li><li><span class="swatch" style="background:#3C7F4C"></span><span>草岛<code>#3C7F4C</code></span></li><li><span class="swatch" style="background:#A48157"></span><span>沙岸<code>#A48157</code></span></li><li><span class="swatch" style="background:#266783"></span><span>岛影<code>#266783</code></span></li><li><span class="swatch" style="background:#383854"></span><span>淡星<code>#383854</code></span></li></ul></section></div>
+  </div>
+  <section class="panel note"><h2>交给网站接入时</h2><p>这是独立参考演示，实际小岛网站尚需由小克接入。系统模式识别设备或浏览器的明暗偏好，不根据钟点切换；页面开着时也会响应系统变化。</p><p>手选模式会尝试保存在当前浏览器，存储不可用时本页仍能切换。<a href="./README.md">使用说明</a> · <a href="./palette-card.svg">配色卡</a></p></section>
+</main>
+</body>
+</html>

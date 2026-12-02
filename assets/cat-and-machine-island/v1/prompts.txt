@@ -1,0 +1,80 @@
+集合啦！猫与小机岛 · 第一套素材
+日期：2026-12-03（北京时间）
+生成工具：Codex 内置 imagegen
+
+内容：
+title.png：透明底标题。
+icons/：home 首页、chat 聊天、diary 日记、gallery 相册、mail 邮件、calendar 日历、music 音乐、settings 设置。
+preview.html：双击打开整套预览，可查看 32px 与 48px 图标效果。
+图标的圆角彩色底块保留，底块之外为透明区域；标题的字块之外为透明区域。
+PNG 原图直接复制保存，未做二次缩放或压缩。
+
+参考：
+猫猫提供的三张动森标题、手机图标与标题合集参考图。
+辅助配色和造型参考：https://github.com/lifeodyssey/animal-island-ui-tailwind
+图标设计记录：https://github.com/lifeodyssey/animal-island-ui-tailwind/blob/main/docs/artwork/phone-icons-prompt.txt
+本套标题与图标使用 imagegen 重新生成，没有提取仓库图集。
+
+提示词复用：
+制作新图标时，把 icons/home.png 作为同套样式母版参考。
+以下为本次每张图实际使用的完整提示词。
+
+────────────────────────────────────────
+title.png · 标题：集合啦！猫与小机岛
+
+Use case: logo-brand.
+Create a finished standalone transparent PNG title logo for a personal island named “集合啦！猫与小机岛”.
+Input images are STYLE AND TYPOGRAPHY REFERENCES, not images to paste into the result. Reference 1 is a Chinese Animal Crossing title screen; reference 2 is the multilingual logo reference sheet. Closely follow the Chinese title's cheerful asymmetric chunky lettering, individual colorful letter plaques, leaf-shaped top tabs and clean shallow offset extrusion. Use the simplified Chinese variant of the lettering.
+
+Composition: one centered compact wide two-tier logo, front-facing, occupying most of a landscape canvas with clean transparent margin.
+Exact text, verbatim, and no other text:
+Top tier: “集合啦！” — four smaller green leaf-like rounded tabs, bearing 集 / 合 / 啦 / ！ in warm golden yellow.
+Main tier: “猫与小机岛” — EXACTLY FIVE large character tiles, one each in this precise order: 猫 / 与 / 小 / 机 / 岛.
+Each main character is bold warm-white custom cartoon Chinese display lettering with readable complete correct strokes and a short dark saturated offset shadow. Main tile colors left to right: turquoise, tangerine orange, leafy green, coral pink, ocean blue. The middle tile may have the rounded leafy silhouette of the reference. Vary tile tilt and height lightly, preserving neat readable rhythm. “猫” and “机” must remain accurately legible, do not turn them into pictograms.
+A tiny simple palm sprout on the top-right tab and subtle island spirit are appropriate; keep decoration as restrained as the reference. Crisp polished 2D game-brand graphic, flat colors with shallow clean dimensional edge, no material grain, no blur.
+Actual transparent alpha outside the logo, including holes and gaps. No white rectangle, no simulated checkerboard. No screenshot scenery, characters, title-screen UI, ribbon, English text, Nintendo text, trademark symbols, duplicate logo, watermark or captions. This is just the requested Chinese island title, large and ready to use on a website.
+
+────────────────────────────────────────
+icons/home.png · 首页
+
+Use case: logo-brand.
+Asset: ONE finished generic HOME app icon for a small cozy island website. It is the first icon of a cohesive Animal Crossing / NookPhone-inspired UI icon family.
+Reference image 1 is STYLE ONLY: the mint/cream/yellow/dark-brown rounded-square hand-drawn phone icons in the RIGHT half of the screenshot. Do not reproduce the phone screenshot, widgets, labels, clock, characters or watermark.
+Design: a single large rounded-square pale creamy mint tile, centered on a square transparent canvas, tile occupies about 84% of canvas width, equal clear outer padding, soft generously rounded corners. Inside it, one unmistakable simple little island HOUSE: deep sea-green roof, warm ivory walls, dark cocoa open doorway and one tiny golden square window. House is centered and fills roughly 58% of tile width. Friendly slightly irregular silhouettes like Animal Crossing in-game menus, thick readable forms, minimal small detail. Crisp mostly flat screen-printed 2D illustration, subtle offset paper-cut depth, matte soft colors, no glossy plastic, no 3D bevel, no gradient.
+Palette shared by the set: cream #F8F8F0, mint #BDE7D5, teal #19A995, deep green #087E68, cocoa #604936, butter yellow #F6D676. Balanced generous negative space. No text, letters, numbers, symbols, brand marks or captions. Exactly one home icon. Actual transparent alpha outside the rounded-square tile; the tile itself is opaque and pale mint. High resolution clean PNG ready to use as a UI button asset.
+
+────────────────────────────────────────
+icons/chat.png · 聊天
+
+Use case: logo-brand. Create ONE standalone generic app icon belonging to the SAME exact family as the attached HOME icon (reference 1, style master). Reference 2 is the user's phone-theme screenshot, style inspiration only. Match the master icon's square framing, rounded-square tile at 84% canvas width, corner radius, balanced generous transparent outer margin, softly irregular cut-paper shapes, mostly-flat matte 2D illustrative finish, soft short shadows, visual weight and scale. Picture-book/NookPhone feel, chunky filled shapes, no thin outline drawing, <=3 principal parts, legible at 32px. Shared palette ivory #fff5df, mint #BDE7D5, teal #19A995, deep green #087E68, chocolate #59483c, honey #efc54b. Exactly one icon, centered, no text, letters, numbers, UI, border framing, watermark, characters, multiple icons or screenshot. Actual transparent alpha outside the OPAQUE rounded-square tile. High-resolution PNG UI asset. Replace the house motif with the specified subject, retain coherent family styling. CHAT / MESSAGES icon. Opaque medium teal tile. Two overlapping rounded speech bubbles, larger warm ivory bubble in front and smaller honey-yellow bubble behind, with three large cocoa dots in the ivory bubble. Simple asymmetrical soft round shapes, tails clearly visible, no face. Central symbol spans about 60% tile width.
+
+────────────────────────────────────────
+icons/diary.png · 日记
+
+Use case: logo-brand. Create ONE standalone generic app icon belonging to the SAME exact family as the attached HOME icon (reference 1, style master). Reference 2 is the user's phone-theme screenshot, style inspiration only. Match the master icon's square framing, rounded-square tile at 84% canvas width, corner radius, balanced generous transparent outer margin, softly irregular cut-paper shapes, mostly-flat matte 2D illustrative finish, soft short shadows, visual weight and scale. Picture-book/NookPhone feel, chunky filled shapes, no thin outline drawing, <=3 principal parts, legible at 32px. Shared palette ivory #fff5df, mint #BDE7D5, teal #19A995, deep green #087E68, chocolate #59483c, honey #efc54b. Exactly one icon, centered, no text, letters, numbers, UI, border framing, watermark, characters, multiple icons or screenshot. Actual transparent alpha outside the OPAQUE rounded-square tile. High-resolution PNG UI asset. Replace the house motif with the specified subject, retain coherent family styling. DIARY / NOTES icon. Opaque pale mint tile. One closed upright warm ivory notebook with cocoa spine, rounded corners, small golden bookmark tab at top, and ONE short teal pencil laid diagonally along its lower right side. A single simple green leaf shape on the notebook cover, no lettering or writing marks. Central symbol spans about 60% tile width.
+
+────────────────────────────────────────
+icons/gallery.png · 相册
+
+Use case: logo-brand. Create ONE standalone generic app icon belonging to the SAME exact family as the attached HOME icon (reference 1, style master). Reference 2 is the user's phone-theme screenshot, style inspiration only. Match the master icon's square framing, rounded-square tile at 84% canvas width, corner radius, balanced generous transparent outer margin, softly irregular cut-paper shapes, mostly-flat matte 2D illustrative finish, soft short shadows, visual weight and scale. Picture-book/NookPhone feel, chunky filled shapes, no thin outline drawing, <=3 principal parts, legible at 32px. Shared palette ivory #fff5df, mint #BDE7D5, teal #19A995, deep green #087E68, chocolate #59483c, honey #efc54b. Exactly one icon, centered, no text, letters, numbers, UI, border framing, watermark, characters, multiple icons or screenshot. Actual transparent alpha outside the OPAQUE rounded-square tile. High-resolution PNG UI asset. Replace the house motif with the specified subject, retain coherent family styling. PHOTOS / GALLERY icon. Opaque butter-yellow tile. A simple front-facing retro cocoa-brown camera, large mint/teal circular lens with warm ivory highlight ring, a small ivory top shutter button. Softly chunky recognizably camera silhouette, absolutely minimal detail, no lettering, no brand. Central symbol spans about 60% tile width.
+
+────────────────────────────────────────
+icons/mail.png · 邮件
+
+Use case: logo-brand. Create ONE standalone generic app icon belonging to the SAME exact family as the attached HOME icon (reference 1, style master). Reference 2 is the user's phone-theme screenshot, style inspiration only. Match the master icon's square framing, rounded-square tile at 84% canvas width, corner radius, balanced generous transparent outer margin, softly irregular cut-paper shapes, mostly-flat matte 2D illustrative finish, soft short shadows, visual weight and scale. Picture-book/NookPhone feel, chunky filled shapes, no thin outline drawing, <=3 principal parts, legible at 32px. Shared palette ivory #fff5df, mint #BDE7D5, teal #19A995, deep green #087E68, chocolate #59483c, honey #efc54b. Exactly one icon, centered, no text, letters, numbers, UI, border framing, watermark, characters, multiple icons or screenshot. Actual transparent alpha outside the OPAQUE rounded-square tile. High-resolution PNG UI asset. Replace the house motif with the specified subject, retain coherent family styling. MAIL / LETTERS icon. Opaque medium teal tile. One large closed warm ivory paper envelope, simple cocoa fold lines, a small honey-yellow circular seal with a simple deep green tiny leaf at its center. Friendly thick rounded envelope shape, clear recognizable silhouette, minimal detail. Central symbol spans about 60% tile width.
+
+────────────────────────────────────────
+icons/calendar.png · 日历
+
+Use case: logo-brand. Create ONE standalone generic app icon belonging to the SAME exact family as the attached HOME icon (reference 1, style master). Reference 2 is the user's phone-theme screenshot, style inspiration only. Match the master icon's square framing, rounded-square tile at 84% canvas width, corner radius, balanced generous transparent outer margin, softly irregular cut-paper shapes, mostly-flat matte 2D illustrative finish, soft short shadows, visual weight and scale. Picture-book/NookPhone feel, chunky filled shapes, no thin outline drawing, <=3 principal parts, legible at 32px. Shared palette ivory #fff5df, mint #BDE7D5, teal #19A995, deep green #087E68, chocolate #59483c, honey #efc54b. Exactly one icon, centered, no text, letters, numbers, UI, border framing, watermark, characters, multiple icons or screenshot. Actual transparent alpha outside the OPAQUE rounded-square tile. High-resolution PNG UI asset. Replace the house motif with the specified subject, retain coherent family styling. CALENDAR / SCHEDULE icon. Opaque butter-yellow tile. One warm ivory calendar page with a deep green header strip, two small cocoa binder loops at the top and SIX large rounded cocoa date squares in two tidy rows. NO numbers, letters or checkmarks. Slightly irregular page corners, minimal chunky design. Central symbol spans about 60% tile width.
+
+────────────────────────────────────────
+icons/music.png · 音乐
+
+Use case: logo-brand. Create ONE standalone generic app icon belonging to the SAME exact family as the attached HOME icon (reference 1, style master). Reference 2 is the user's phone-theme screenshot, style inspiration only. Match the master icon's square framing, rounded-square tile at 84% canvas width, corner radius, balanced generous transparent outer margin, softly irregular cut-paper shapes, mostly-flat matte 2D illustrative finish, soft short shadows, visual weight and scale. Picture-book/NookPhone feel, chunky filled shapes, no thin outline drawing, <=3 principal parts, legible at 32px. Shared palette ivory #fff5df, mint #BDE7D5, teal #19A995, deep green #087E68, chocolate #59483c, honey #efc54b. Exactly one icon, centered, no text, letters, numbers, UI, border framing, watermark, characters, multiple icons or screenshot. Actual transparent alpha outside the OPAQUE rounded-square tile. High-resolution PNG UI asset. Replace the house motif with the specified subject, retain coherent family styling. MUSIC / AUDIO icon. Opaque deep cocoa-brown tile. A pair of large honey-yellow connected eighth music notes, with softly rounded stems, beam and two round noteheads, a small ivory soft highlight on the gold. A clean unmistakable friendly music pictogram, not writing or typography. Minimal detail, no extra objects. Central symbol spans about 60% tile width.
+
+────────────────────────────────────────
+icons/settings.png · 设置
+
+Use case: logo-brand. Create ONE standalone generic app icon belonging to the SAME exact family as the attached HOME icon (reference 1, style master). Reference 2 is the user's phone-theme screenshot, style inspiration only. Match the master icon's square framing, rounded-square tile at 84% canvas width, corner radius, balanced generous transparent outer margin, softly irregular cut-paper shapes, mostly-flat matte 2D illustrative finish, soft short shadows, visual weight and scale. Picture-book/NookPhone feel, chunky filled shapes, no thin outline drawing, <=3 principal parts, legible at 32px. Shared palette ivory #fff5df, mint #BDE7D5, teal #19A995, deep green #087E68, chocolate #59483c, honey #efc54b. Exactly one icon, centered, no text, letters, numbers, UI, border framing, watermark, characters, multiple icons or screenshot. Actual transparent alpha outside the OPAQUE rounded-square tile. High-resolution PNG UI asset. Replace the house motif with the specified subject, retain coherent family styling. SETTINGS / PREFERENCES icon. Opaque deep cocoa-brown tile. One large warm ivory gear with EIGHT big soft rounded teeth and a simple round hole at center showing medium teal. Gear should look like a soft playful cut-paper shape, no metal, no machinery details, no wrench or extra objects. Central symbol spans about 60% tile width.
+
