@@ -6,7 +6,7 @@
 
 ## 直接取图与配色
 
-以下链接直接返回原文件，可公开下载。完整的 12 张 PNG 路径、尺寸、字节数和 SHA-256 在 [assets.json](assets.json)。
+以下链接直接返回原文件，可公开下载。完整的 13 张 PNG 路径、尺寸、字节数和 SHA-256 在 [assets.json](assets.json)。
 
 | 素材 | 公开原文件 |
 | --- | --- |
@@ -38,3 +38,9 @@
 ## 来源记录
 
 标题、图标与日夜小岛使用 Codex 内置 imagegen，按用户提供的风格参考生成；配色卡由壁纸代表取色绘制。初版辅助配色和造型参考来自 [lifeodyssey/animal-island-ui-tailwind](https://github.com/lifeodyssey/animal-island-ui-tailwind)，未提取该仓库图集。具体提示词与方法见各版本目录的 prompts.txt、art-prompts.txt 和 palette.json。
+
+## 新增：Kitten Island 弧形红飘带
+
+[透明 PNG 直链](https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/ribbon-v1/kitten-island.png) · [接入说明](assets/cat-and-machine-island/ribbon-v1/README.md)
+
+![Kitten Island 红飘带](assets/cat-and-machine-island/ribbon-v1/kitten-island.png)

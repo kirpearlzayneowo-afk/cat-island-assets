@@ -137,6 +137,17 @@
       "height_px": 1370,
       "size_bytes": 130784,
       "sha256": "785089a72c80cdb147660c829c8c04708b131b2a83454ab3efe177f92cd4f498"
+    },
+    {
+      "id": "kitten-island-ribbon",
+      "label_zh": "Kitten Island 弧形红飘带",
+      "path": "assets/cat-and-machine-island/ribbon-v1/kitten-island.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/ribbon-v1/kitten-island.png",
+      "mime_type": "image/png",
+      "width_px": 2172,
+      "height_px": 724,
+      "size_bytes": 659278,
+      "sha256": "47fbf153bc416099c2d661b06936c03502ff47584d2fa17ac4041dd75af72246"
     }
   ],
   "supporting_files": {
@@ -146,7 +157,9 @@
     "palette": "assets/cat-and-machine-island/day-night-v1/palette.json",
     "palette_card_svg": "assets/cat-and-machine-island/day-night-v1/palette-card.svg",
     "theme_css": "assets/cat-and-machine-island/day-night-v1/theme.css",
-    "theme_js": "assets/cat-and-machine-island/day-night-v1/theme.js"
+    "theme_js": "assets/cat-and-machine-island/day-night-v1/theme.js",
+    "ribbon_readme": "assets/cat-and-machine-island/ribbon-v1/README.md",
+    "ribbon_prompt": "assets/cat-and-machine-island/ribbon-v1/prompt.txt"
   },
   "provenance_zh": "标题、图标和日夜小岛由 Codex 内置 imagegen 生成；色卡以采样颜色绘制。各版本目录保留生成提示词和配色说明，用户原始参考截图不随仓库分发。"
 }
