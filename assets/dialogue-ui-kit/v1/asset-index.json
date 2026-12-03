@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "svg": "assets/svg/bubble-base.svg",
+      "png": "assets/png/bubble-base.png",
+      "width": 960,
+      "height": 280,
+      "type": "bubble",
+      "transparent": true,
+      "text_included": false
+    },
+    {
+      "svg": "assets/svg/nameplate-base.svg",
+      "png": "assets/png/nameplate-base.png",
+      "width": 210,
+      "height": 105,
+      "type": "mask",
+      "transparent": true,
+      "text_included": false
+    },
+    {
+      "svg": "assets/svg/dialogue-charcoal.svg",
+      "png": "assets/png/dialogue-charcoal.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "charcoal",
+      "color": "#3F3D31"
+    },
+    {
+      "svg": "assets/svg/dialogue-ash-beige.svg",
+      "png": "assets/png/dialogue-ash-beige.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "ash-beige",
+      "color": "#CFC9B9"
+    },
+    {
+      "svg": "assets/svg/dialogue-blue.svg",
+      "png": "assets/png/dialogue-blue.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "blue",
+      "color": "#378CDD"
+    },
+    {
+      "svg": "assets/svg/dialogue-blue-gray.svg",
+      "png": "assets/png/dialogue-blue-gray.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "blue-gray",
+      "color": "#9EBCC7"
+    },
+    {
+      "svg": "assets/svg/dialogue-green.svg",
+      "png": "assets/png/dialogue-green.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "green",
+      "color": "#359950"
+    },
+    {
+      "svg": "assets/svg/dialogue-mint.svg",
+      "png": "assets/png/dialogue-mint.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "mint",
+      "color": "#51CEB0"
+    },
+    {
+      "svg": "assets/svg/dialogue-coral-red.svg",
+      "png": "assets/png/dialogue-coral-red.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "coral-red",
+      "color": "#F44E4E"
+    },
+    {
+      "svg": "assets/svg/dialogue-orange.svg",
+      "png": "assets/png/dialogue-orange.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "orange",
+      "color": "#FE854C"
+    },
+    {
+      "svg": "assets/svg/dialogue-lavender-pink.svg",
+      "png": "assets/png/dialogue-lavender-pink.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "lavender-pink",
+      "color": "#DE99D2"
+    },
+    {
+      "svg": "assets/svg/dialogue-pink.svg",
+      "png": "assets/png/dialogue-pink.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "pink",
+      "color": "#FF9FB0"
+    },
+    {
+      "svg": "assets/svg/dialogue-yellow.svg",
+      "png": "assets/png/dialogue-yellow.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "yellow",
+      "color": "#F1CE32"
+    },
+    {
+      "svg": "assets/svg/dialogue-khaki.svg",
+      "png": "assets/png/dialogue-khaki.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "khaki",
+      "color": "#D1C980"
+    },
+    {
+      "svg": "assets/svg/dialogue-gray.svg",
+      "png": "assets/png/dialogue-gray.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "gray",
+      "color": "#94908F"
+    },
+    {
+      "svg": "assets/svg/dialogue-brown.svg",
+      "png": "assets/png/dialogue-brown.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "brown",
+      "color": "#593A35"
+    },
+    {
+      "svg": "assets/svg/dialogue-burgundy.svg",
+      "png": "assets/png/dialogue-burgundy.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "burgundy",
+      "color": "#804041"
+    },
+    {
+      "svg": "assets/svg/dialogue-rust.svg",
+      "png": "assets/png/dialogue-rust.png",
+      "width": 960,
+      "height": 340,
+      "type": "dialogue",
+      "transparent": true,
+      "text_included": false,
+      "color_id": "rust",
+      "color": "#BE5331"
+    },
+    {
+      "svg": "assets/svg/option-short.svg",
+      "png": "assets/png/option-short.png",
+      "width": 350,
+      "height": 240,
+      "type": "option",
+      "transparent": true,
+      "text_included": false
+    },
+    {
+      "svg": "assets/svg/option-wide.svg",
+      "png": "assets/png/option-wide.png",
+      "width": 440,
+      "height": 240,
+      "type": "option",
+      "transparent": true,
+      "text_included": false
+    },
+    {
+      "svg": "assets/svg/option-highlight.svg",
+      "png": "assets/png/option-highlight.png",
+      "width": 300,
+      "height": 32,
+      "type": "highlight",
+      "transparent": true,
+      "text_included": false
+    },
+    {
+      "svg": "assets/svg/pointer.svg",
+      "png": "assets/png/pointer.png",
+      "width": 54,
+      "height": 54,
+      "type": "pointer",
+      "transparent": true,
+      "text_included": false
+    }
+  ]
+}

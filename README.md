@@ -1,12 +1,12 @@
 # 猫与小机岛 · 素材库
 
-这里放标题、导航图标、日夜椰树小岛，以及配色和主题切换参考。给小克或其他代码助手这个仓库地址，就能按目录取用。
+这里放标题、导航图标、日夜椰树小岛、对话框组件，以及配色和界面研究笔记。给小克或其他代码助手这个仓库地址，就能按目录取用。
 
 ![集合啦！猫与小机岛](assets/cat-and-machine-island/v1/title.png)
 
 ## 直接取图与配色
 
-以下链接直接返回原文件，可公开下载。完整的 13 张 PNG 路径、尺寸、字节数和 SHA-256 在 [assets.json](assets.json)。
+以下链接直接返回原文件，可公开下载。标题、图标、日夜小岛与飘带这 13 张初版 PNG 的路径、尺寸等信息在 [assets.json](assets.json)；新增组件包另有独立清单。
 
 | 素材 | 公开原文件 |
 | --- | --- |
@@ -33,7 +33,7 @@
 - [日夜主题接入说明](assets/cat-and-machine-island/day-night-v1/README.md)：系统模式会实时响应明暗偏好，也提供记住手选模式的独立示例。
 - 下载整个仓库：[ZIP](https://github.com/kirpearlzayneowo-afk/cat-island-assets/archive/refs/heads/main.zip)。
 
-主题包是供实际项目接入的独立演示；当前正式小岛网站未作修改。仓库只放生成素材和相关说明，未包含用户原始参考截图。
+主题包是供实际项目接入的独立演示；当前正式小岛网站未作修改。仓库放生成素材、按参考重建的网页组件和相关说明，未包含用户原始参考截图。每个目录的来源和使用限制分别记录，不能将某一目录的许可套用到整库。
 
 ## 来源记录
 
@@ -44,3 +44,11 @@
 [透明 PNG 直链](https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/ribbon-v1/kitten-island.png) · [接入说明](assets/cat-and-machine-island/ribbon-v1/README.md)
 
 ![Kitten Island 红飘带](assets/cat-and-machine-island/ribbon-v1/kitten-island.png)
+
+## 新增：16 色对话框 UI
+
+[素材与接入说明](assets/dialogue-ui-kit/v1/README.md) · [本地预览页](assets/dialogue-ui-kit/v1/preview.html) · [颜色数据](assets/dialogue-ui-kit/v1/palette.json) · [字体笔记](assets/dialogue-ui-kit/v1/FONT-NOTES.md)
+
+包含透明对话框、16 色姓名标签、黄色选项框及网页组件。按 dorara 分享的参考重建；来源与“禁止商用”说明见该目录，未分发原始截图或字体文件。
+
+![16 色对话框总览](assets/dialogue-ui-kit/v1/overview.png)

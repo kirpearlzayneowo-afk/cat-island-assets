@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "title": "Dialogue UI kit",
+  "version": "1.0.0",
+  "date": "2026-12-03",
+  "reference_author": "dorara",
+  "reference_account": "942746568",
+  "usage_scope": "Non-commercial study and sharing only; see README.md and sources.json.",
+  "original_references_included": false,
+  "font_files_included": false,
+  "asset_pairs": 22,
+  "nameplate_colors": 16,
+  "files": [
+    {
+      "path": "FONT-NOTES.md",
+      "bytes": 1608,
+      "sha256": "267ad413bbb67aa8af83459ecf81b812eb0b0a3dc6881202b7e83f7eba9a5b95"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5926,
+      "sha256": "506f5b1e5fbde79df97b41ffc51f131c234d2d3b0bc0b78cc5c1daabab1dcb95"
+    },
+    {
+      "path": "asset-index.json",
+      "bytes": 5938,
+      "sha256": "44ebaf5e16cde2ca00317261e10233a9ed0e11466b68a04e826b8e067bb325e1"
+    },
+    {
+      "path": "assets/png/bubble-base.png",
+      "bytes": 10439,
+      "sha256": "cb9d3824c226211f150dd55f922ea8a1aaf659ff5cf82189bcc1df13c01f9cc8"
+    },
+    {
+      "path": "assets/png/dialogue-ash-beige.png",
+      "bytes": 13063,
+      "sha256": "4bda6c4fa71a6e8e7cd5acbecb83daa173e8a980f932e4e4800c33c874a457f3"
+    },
+    {
+      "path": "assets/png/dialogue-blue-gray.png",
+      "bytes": 13097,
+      "sha256": "8775ae0d71d3f0203bdf16e6b6d36c3fba30d421b6b8cd1cd30d1fd0f6204ed2"
+    },
+    {
+      "path": "assets/png/dialogue-blue.png",
+      "bytes": 13144,
+      "sha256": "575b7d949d9194bcd9abd04b355e20fb21e6962343cafd97a66ff8fe0f57587e"
+    },
+    {
+      "path": "assets/png/dialogue-brown.png",
+      "bytes": 13233,
+      "sha256": "c8b5fd1fab1087fee383db834f82dacd4efb8ecc15bde96db1fbe2cb528dfddd"
+    },
+    {
+      "path": "assets/png/dialogue-burgundy.png",
+      "bytes": 13184,
+      "sha256": "1a7742b4953b3df2732b0f28ad6b6674ec61606af01df6514f1a8b529e29670e"
+    },
+    {
+      "path": "assets/png/dialogue-charcoal.png",
+      "bytes": 13174,
+      "sha256": "9f57acaf341d7878f066ce3778f77d57c9451c89c625ba926cd54ff17988fb81"
+    },
+    {
+      "path": "assets/png/dialogue-coral-red.png",
+      "bytes": 13040,
+      "sha256": "09647e16b82ece18f6b3f6b44b9a84c1f401ecb9015f79f199e071a39518b6d0"
+    },
+    {
+      "path": "assets/png/dialogue-gray.png",
+      "bytes": 13087,
+      "sha256": "2715a51d8cd9ca49f2ba16a050d154e9a547e6dcca246187ec26879f18b574a8"
+    },
+    {
+      "path": "assets/png/dialogue-green.png",
+      "bytes": 13225,
+      "sha256": "8048d7c603fbb5493ca97ce3b0a7443b2b693d560eb4cae0c31a8801f1452d70"
+    },
+    {
+      "path": "assets/png/dialogue-khaki.png",
+      "bytes": 13082,
+      "sha256": "aeff37a0c8dff3d16fadae36ed8ad4551c46f3f2d178dc913cbd236708386fde"
+    },
+    {
+      "path": "assets/png/dialogue-lavender-pink.png",
+      "bytes": 13007,
+      "sha256": "ecf47f41a518668a26568ac11f2a3f63067b3ffdee16cc1d50d1e4dcf378210f"
+    },
+    {
+      "path": "assets/png/dialogue-mint.png",
+      "bytes": 13155,
+      "sha256": "7b3dcda42871ae486750293c4bc947e562a474cc4bc77e89db4c6fb7d8fc47bd"
+    },
+    {
+      "path": "assets/png/dialogue-orange.png",
+      "bytes": 12967,
+      "sha256": "87ff5b7c77627539e1e395769a3579743566824c0e2530b844edd76374cfd849"
+    },
+    {
+      "path": "assets/png/dialogue-pink.png",
+      "bytes": 12800,
+      "sha256": "a14fa8036576fe8448495bd50eda347d5e047614b1061cb3e4037aa6f8bf651a"
+    },
+    {
+      "path": "assets/png/dialogue-rust.png",
+      "bytes": 13207,
+      "sha256": "4cafb07b671684f17491fd9539e916be382e96d813c42f01839e884c477341f5"
+    },
+    {
+      "path": "assets/png/dialogue-yellow.png",
+      "bytes": 13097,
+      "sha256": "ff88af642eeb038782b428d5bc498f78de0e653d7cf9f1b90c9cb0753dc307cd"
+    },
+    {
+      "path": "assets/png/nameplate-base.png",
+      "bytes": 1724,
+      "sha256": "874652d293e46c2a5e8d5ae0299926d08f0d4ddc7e6e6c6e4d3f7bb31bd5c1ef"
+    },
+    {
+      "path": "assets/png/option-highlight.png",
+      "bytes": 679,
+      "sha256": "b170863375da9e840d57a6db9e1cda36410849505ce90eff1fe6387b4245461a"
+    },
+    {
+      "path": "assets/png/option-short.png",
+      "bytes": 5170,
+      "sha256": "0a9b34d90bc833cadd273770454ea3e4e33eb3e6d69f4c68d296a538d0f221cc"
+    },
+    {
+      "path": "assets/png/option-wide.png",
+      "bytes": 5612,
+      "sha256": "4cf1b3696ddf52abdd6ef0bfeba4bdf1a0d82cf2d35e2bd1b569b18bd37d4bc2"
+    },
+    {
+      "path": "assets/png/pointer.png",
+      "bytes": 578,
+      "sha256": "343cb97208e23d8ddf714a1e3ac5a4c1a3a27779e991c6cd40d6a6162b75fac2"
+    },
+    {
+      "path": "assets/svg/bubble-base.svg",
+      "bytes": 633,
+      "sha256": "3703ccee6a35adfaef2af420321b6521ff05fa5f70d95b99ca2eb02d2b3b67ad"
+    },
+    {
+      "path": "assets/svg/dialogue-ash-beige.svg",
+      "bytes": 879,
+      "sha256": "ed1af33bbc90d9d8e688ab588b156869331bcfd38f476d563d6dbd4ca4179542"
+    },
+    {
+      "path": "assets/svg/dialogue-blue-gray.svg",
+      "bytes": 876,
+      "sha256": "1726221b60480d2f573139e84f879015f0e351397021228d3c118c55c5c51c08"
+    },
+    {
+      "path": "assets/svg/dialogue-blue.svg",
+      "bytes": 876,
+      "sha256": "f892ca3f59a2675363e965921c64aa7758fb6377da7dee6396f933dd8011f1cd"
+    },
+    {
+      "path": "assets/svg/dialogue-brown.svg",
+      "bytes": 876,
+      "sha256": "ecec38104b8beb4a19519857b1027745bdc10d59d3ab2b3df53c6e25e8ac830b"
+    },
+    {
+      "path": "assets/svg/dialogue-burgundy.svg",
+      "bytes": 876,
+      "sha256": "e8091228c1c74027a61b0e083c6b6d01098e888f9ff4d15a3377906c42ae9f1d"
+    },
+    {
+      "path": "assets/svg/dialogue-charcoal.svg",
+      "bytes": 876,
+      "sha256": "0366ab1280564744ad25c6db7109c6cd7f856b58cfc11a186f66ef184a75e89e"
+    },
+    {
+      "path": "assets/svg/dialogue-coral-red.svg",
+      "bytes": 879,
+      "sha256": "7af04b8f271a1347d3184a1db2cfa7a9666e3a1b086a1d27b907bc226bbefeb7"
+    },
+    {
+      "path": "assets/svg/dialogue-gray.svg",
+      "bytes": 876,
+      "sha256": "77fa06903ea3cb8c3b45f5aab58ea3c7e956d65f507e84341d9da7198458b023"
+    },
+    {
+      "path": "assets/svg/dialogue-green.svg",
+      "bytes": 876,
+      "sha256": "0999a3b08f146dabb52bd4fb097da59a2fd4a881cbaa2774683f03abbad52efc"
+    },
+    {
+      "path": "assets/svg/dialogue-khaki.svg",
+      "bytes": 876,
+      "sha256": "406fd9e60d5b640ad5d7cb645f7a09169ce4b195c4f7e73c1bb988b1e68e5353"
+    },
+    {
+      "path": "assets/svg/dialogue-lavender-pink.svg",
+      "bytes": 879,
+      "sha256": "4d7a00f8e8101bd48f71897d63bd2e5557c226a406c38da10cd07148d7c8d127"
+    },
+    {
+      "path": "assets/svg/dialogue-mint.svg",
+      "bytes": 879,
+      "sha256": "095d191d761449af210859da018bcaa45994abfe2f2d73fba659f6205ce33658"
+    },
+    {
+      "path": "assets/svg/dialogue-orange.svg",
+      "bytes": 876,
+      "sha256": "2c22ad900251fa505e6a4d987286a42e94ddf098e673a1952f7fa7158fd328fd"
+    },
+    {
+      "path": "assets/svg/dialogue-pink.svg",
+      "bytes": 876,
+      "sha256": "cc4d0dfb712866caa4b3abb56b7c1e167a79981af4cac3915f526a302f6e06f1"
+    },
+    {
+      "path": "assets/svg/dialogue-rust.svg",
+      "bytes": 876,
+      "sha256": "cdf315aa69f611894c416f54ad6da638d299acd60f7d6acbfd7fa14689fa3afb"
+    },
+    {
+      "path": "assets/svg/dialogue-yellow.svg",
+      "bytes": 876,
+      "sha256": "eefdcc0b70bc2a6ed37f24b4c4ca80498ea9acfed14f047d80a911840d37c2b8"
+    },
+    {
+      "path": "assets/svg/nameplate-base.svg",
+      "bytes": 469,
+      "sha256": "8179af79bfb64cb37bc3841791da52522384d321459a2cdcaa6d9c620093ee8b"
+    },
+    {
+      "path": "assets/svg/option-highlight.svg",
+      "bytes": 372,
+      "sha256": "84b27d72385d718cdfd940379b5b7efe18c19d1505f84341a27166a1524ab2ac"
+    },
+    {
+      "path": "assets/svg/option-short.svg",
+      "bytes": 495,
+      "sha256": "03e0520011ab3256b8bd66be9b2dabf9e4dbb8531fc33cd7a078f50e941f72b7"
+    },
+    {
+      "path": "assets/svg/option-wide.svg",
+      "bytes": 494,
+      "sha256": "732392bf20506bb455b8c5b05fc81ac935c518361763dce371014d1d256ab21a"
+    },
+    {
+      "path": "assets/svg/pointer.svg",
+      "bytes": 417,
+      "sha256": "5171b482fe6ab5603cb6d5d42b988b58a07e441ae71967a7bfff48d8b9bd66ff"
+    },
+    {
+      "path": "components.css",
+      "bytes": 5283,
+      "sha256": "c93e132ea8ce0308d218cf4de3054ebf6b87cb8cbb4b45b2a4ef81ff2bf112a4"
+    },
+    {
+      "path": "overview.png",
+      "bytes": 400595,
+      "sha256": "ab9fb7906e6cd9667f05971793dd849ee7f504ade2781aa6700f4cb73293c3dc"
+    },
+    {
+      "path": "palette.json",
+      "bytes": 17456,
+      "sha256": "0f1734be8d2e7f9d1d33ea08f02fb6f452d166d35ba153d0bb5dfa6c53cf873a"
+    },
+    {
+      "path": "palette.png",
+      "bytes": 131061,
+      "sha256": "fdb66eea962737ca0ac9405c37828d51f6771b49f9815bd86c51de99064dbacc"
+    },
+    {
+      "path": "palette.svg",
+      "bytes": 7327,
+      "sha256": "ae26a5063bd975f1bc3ef9fa5abcdf4dc3c1e0435b51cd28bd46c896a34a49a0"
+    },
+    {
+      "path": "preview-mobile.png",
+      "bytes": 392216,
+      "sha256": "7c2b4052c78cad1ff494b934e258c57c8c7a2437fc34f67ab0fa8142b6f94cdf"
+    },
+    {
+      "path": "preview.html",
+      "bytes": 45429,
+      "sha256": "4a3a1636f895517a5f5ba0db7770b6d9faf7c752f8e085808f5aaa9d49420b4a"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 3850,
+      "sha256": "257ef3efb09f4518764462b6d27739531d16d5fd794264dc70a79550b4ce7957"
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 1044,
+      "sha256": "006be16a61ef741ebf8cb928bee2db65709cc747e6758f55b0c69117a4323f10"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 17835,
+      "sha256": "e4b24230ca56823bb3022ab8958121dba07d4d15171394db8eaf73b03f96131e"
+    }
+  ],
+  "manifest_note": "This manifest excludes itself to avoid recursive hashing."
+}

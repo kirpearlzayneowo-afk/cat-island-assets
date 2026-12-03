@@ -4,7 +4,7 @@
   "repository": "https://github.com/kirpearlzayneowo-afk/cat-island-assets",
   "branch": "main",
   "path_base": ".",
-  "description_zh": "12 张 PNG 的公开原图地址、尺寸、字节数和 SHA-256。相对路径以仓库根目录为基准。",
+  "description_zh": "标题等13张初版PNG的公开原图信息，以及新增UI组件包和设计研究的索引。相对路径以仓库根目录为基准。",
   "assets": [
     {
       "id": "title",
@@ -161,5 +161,17 @@
     "ribbon_readme": "assets/cat-and-machine-island/ribbon-v1/README.md",
     "ribbon_prompt": "assets/cat-and-machine-island/ribbon-v1/prompt.txt"
   },
-  "provenance_zh": "标题、图标和日夜小岛由 Codex 内置 imagegen 生成；色卡以采样颜色绘制。各版本目录保留生成提示词和配色说明，用户原始参考截图不随仓库分发。"
+  "provenance_zh": "标题、图标和日夜小岛由 Codex 内置 imagegen 生成；色卡以采样颜色绘制。各版本目录保留生成提示词和配色说明，用户原始参考截图不随仓库分发。 对话框组件为SVG/CSS重建，来源及非商用限制见其独立目录。",
+  "collections": [
+    {
+      "id": "dialogue-ui-kit-v1",
+      "label_zh": "16色对话框UI素材",
+      "path": "assets/dialogue-ui-kit/v1/",
+      "readme": "assets/dialogue-ui-kit/v1/README.md",
+      "manifest": "assets/dialogue-ui-kit/v1/manifest.json",
+      "palette": "assets/dialogue-ui-kit/v1/palette.json",
+      "preview": "assets/dialogue-ui-kit/v1/preview.html",
+      "provenance_zh": "按dorara提供的动森对话框参考进行SVG/CSS重建，保留来源非商用说明。"
+    }
+  ]
 }

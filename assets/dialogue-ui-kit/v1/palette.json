@@ -1,0 +1,977 @@
+{
+  "schema_version": 1,
+  "title": "Organic dialogue UI — approximate reference palette",
+  "color_space": "sRGB",
+  "approximate": true,
+  "method": {
+    "description": "Per-channel median of a 21 × 21 square fully inside a flat region of the supplied JPEG; no resampling, enhancement, or recoloring of the references.",
+    "coordinate_origin": "top-left, zero-based pixels",
+    "uncertainty": "JPEG compression, color profiles and prior screenshot processing affect the result. These are approximate captured colors, not official game design tokens."
+  },
+  "nameplates": [
+    {
+      "id": "charcoal",
+      "label": "炭黑",
+      "role": "nameplate",
+      "hex": "#3F3D31",
+      "rgb": [
+        63,
+        61,
+        49
+      ],
+      "reference": "ref-4",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        960
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          63,
+          63
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          49,
+          49
+        ]
+      ],
+      "foreground": "#FFFFFF",
+      "foreground_contrast_ratio": 10.92
+    },
+    {
+      "id": "ash-beige",
+      "label": "浅米灰",
+      "role": "nameplate",
+      "hex": "#CFC9B9",
+      "rgb": [
+        207,
+        201,
+        185
+      ],
+      "reference": "ref-5",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        137
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          207,
+          207
+        ],
+        [
+          201,
+          201
+        ],
+        [
+          185,
+          185
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 9.96
+    },
+    {
+      "id": "blue",
+      "label": "湖蓝",
+      "role": "nameplate",
+      "hex": "#378CDD",
+      "rgb": [
+        55,
+        140,
+        221
+      ],
+      "reference": "ref-5",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        516
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          55,
+          55
+        ],
+        [
+          140,
+          140
+        ],
+        [
+          221,
+          221
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 4.67
+    },
+    {
+      "id": "blue-gray",
+      "label": "雾蓝",
+      "role": "nameplate",
+      "hex": "#9EBCC7",
+      "rgb": [
+        158,
+        188,
+        199
+      ],
+      "reference": "ref-5",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        895
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          158,
+          158
+        ],
+        [
+          188,
+          188
+        ],
+        [
+          199,
+          199
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 8.21
+    },
+    {
+      "id": "green",
+      "label": "草绿",
+      "role": "nameplate",
+      "hex": "#359950",
+      "rgb": [
+        53,
+        153,
+        80
+      ],
+      "reference": "ref-6",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        137
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          53,
+          53
+        ],
+        [
+          153,
+          153
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 4.57
+    },
+    {
+      "id": "mint",
+      "label": "薄荷绿",
+      "role": "nameplate",
+      "hex": "#51CEB0",
+      "rgb": [
+        81,
+        206,
+        176
+      ],
+      "reference": "ref-6",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        516
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          81,
+          81
+        ],
+        [
+          206,
+          206
+        ],
+        [
+          176,
+          176
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 8.47
+    },
+    {
+      "id": "coral-red",
+      "label": "珊瑚红",
+      "role": "nameplate",
+      "hex": "#F44E4E",
+      "rgb": [
+        244,
+        78,
+        78
+      ],
+      "reference": "ref-6",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        895
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          244,
+          244
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          78,
+          78
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 4.74
+    },
+    {
+      "id": "orange",
+      "label": "橘色",
+      "role": "nameplate",
+      "hex": "#FE854C",
+      "rgb": [
+        254,
+        133,
+        76
+      ],
+      "reference": "ref-7",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        137
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          254,
+          254
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          76,
+          76
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 6.8
+    },
+    {
+      "id": "lavender-pink",
+      "label": "浅紫粉",
+      "role": "nameplate",
+      "hex": "#DE99D2",
+      "rgb": [
+        222,
+        153,
+        210
+      ],
+      "reference": "ref-7",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        516
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          222,
+          222
+        ],
+        [
+          153,
+          153
+        ],
+        [
+          210,
+          210
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 7.52
+    },
+    {
+      "id": "pink",
+      "label": "樱粉",
+      "role": "nameplate",
+      "hex": "#FF9FB0",
+      "rgb": [
+        255,
+        159,
+        176
+      ],
+      "reference": "ref-7",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        895
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          255,
+          255
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          176,
+          176
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 8.5
+    },
+    {
+      "id": "yellow",
+      "label": "柠黄",
+      "role": "nameplate",
+      "hex": "#F1CE32",
+      "rgb": [
+        241,
+        206,
+        50
+      ],
+      "reference": "ref-8",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        137
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          241,
+          241
+        ],
+        [
+          206,
+          206
+        ],
+        [
+          50,
+          50
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 10.67
+    },
+    {
+      "id": "khaki",
+      "label": "黄灰",
+      "role": "nameplate",
+      "hex": "#D1C980",
+      "rgb": [
+        209,
+        201,
+        128
+      ],
+      "reference": "ref-8",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        516
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          209,
+          209
+        ],
+        [
+          201,
+          201
+        ],
+        [
+          128,
+          128
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 9.7
+    },
+    {
+      "id": "gray",
+      "label": "暖灰",
+      "role": "nameplate",
+      "hex": "#94908F",
+      "rgb": [
+        148,
+        144,
+        143
+      ],
+      "reference": "ref-8",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        895
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          148,
+          148
+        ],
+        [
+          144,
+          144
+        ],
+        [
+          143,
+          143
+        ]
+      ],
+      "foreground": "#211F1A",
+      "foreground_contrast_ratio": 5.21
+    },
+    {
+      "id": "brown",
+      "label": "深棕",
+      "role": "nameplate",
+      "hex": "#593A35",
+      "rgb": [
+        89,
+        58,
+        53
+      ],
+      "reference": "ref-9",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        137
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          89,
+          89
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          53,
+          53
+        ]
+      ],
+      "foreground": "#FFFFFF",
+      "foreground_contrast_ratio": 10.09
+    },
+    {
+      "id": "burgundy",
+      "label": "酒红",
+      "role": "nameplate",
+      "hex": "#804041",
+      "rgb": [
+        128,
+        64,
+        65
+      ],
+      "reference": "ref-9",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        516
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          65,
+          65
+        ]
+      ],
+      "foreground": "#FFFFFF",
+      "foreground_contrast_ratio": 7.7
+    },
+    {
+      "id": "rust",
+      "label": "赭红",
+      "role": "nameplate",
+      "hex": "#BE5331",
+      "rgb": [
+        190,
+        83,
+        49
+      ],
+      "reference": "ref-9",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        175,
+        895
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          190,
+          190
+        ],
+        [
+          83,
+          83
+        ],
+        [
+          49,
+          49
+        ]
+      ],
+      "foreground": "#FFFFFF",
+      "foreground_contrast_ratio": 4.7
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "bubble",
+      "label": "奶油气泡",
+      "role": "surface",
+      "hex": "#FFFAE6",
+      "rgb": [
+        255,
+        250,
+        230
+      ],
+      "reference": "ref-5",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        450,
+        230
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          255,
+          255
+        ],
+        [
+          250,
+          250
+        ],
+        [
+          230,
+          230
+        ]
+      ]
+    },
+    {
+      "id": "option",
+      "label": "黄色选项",
+      "role": "surface",
+      "hex": "#FEED9F",
+      "rgb": [
+        254,
+        237,
+        159
+      ],
+      "reference": "ref-4",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        270,
+        730
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          254,
+          254
+        ],
+        [
+          237,
+          237
+        ],
+        [
+          159,
+          159
+        ]
+      ]
+    },
+    {
+      "id": "highlight",
+      "label": "选中高亮",
+      "role": "surface",
+      "hex": "#FFC80C",
+      "rgb": [
+        255,
+        200,
+        12
+      ],
+      "reference": "ref-4",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        270,
+        662
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          247,
+          255
+        ],
+        [
+          197,
+          202
+        ],
+        [
+          10,
+          19
+        ]
+      ]
+    }
+  ],
+  "typography_accents": [
+    {
+      "id": "text",
+      "label": "正文棕",
+      "role": "text",
+      "hex": "#786141",
+      "rgb": [
+        120,
+        97,
+        65
+      ],
+      "reference": "ref-5",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        553,
+        80
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          120,
+          120
+        ],
+        [
+          97,
+          97
+        ],
+        [
+          65,
+          65
+        ]
+      ]
+    },
+    {
+      "id": "item",
+      "label": "物品青",
+      "role": "text",
+      "hex": "#02B5CB",
+      "rgb": [
+        2,
+        181,
+        203
+      ],
+      "reference": "ref-5",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        636,
+        80
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          2,
+          2
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          203,
+          203
+        ]
+      ]
+    },
+    {
+      "id": "person-green",
+      "label": "人名绿",
+      "role": "text",
+      "hex": "#39BC30",
+      "rgb": [
+        57,
+        188,
+        48
+      ],
+      "reference": "ref-5",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        720,
+        80
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          57,
+          57
+        ],
+        [
+          188,
+          188
+        ],
+        [
+          48,
+          48
+        ]
+      ]
+    },
+    {
+      "id": "person-orange",
+      "label": "人名橙",
+      "role": "text",
+      "hex": "#E4911B",
+      "rgb": [
+        228,
+        145,
+        27
+      ],
+      "reference": "ref-5",
+      "source_dimensions": [
+        958,
+        1280
+      ],
+      "sample_center": [
+        803,
+        80
+      ],
+      "patch_size": [
+        21,
+        21
+      ],
+      "pixel_count": 441,
+      "method": "per-channel median, original JPEG pixels, zero-based coordinates",
+      "channel_ranges": [
+        [
+          228,
+          228
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          27,
+          27
+        ]
+      ]
+    }
+  ],
+  "implementation_inks": {
+    "body": "#786141",
+    "dark": "#3F3D31",
+    "item": "#007686",
+    "person_green": "#286D24",
+    "person_orange": "#8C500C",
+    "note": "Darker implementation accent inks improve readability. Original sampled accents remain separate tokens."
+  }
+}

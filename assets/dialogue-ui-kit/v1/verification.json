@@ -1,0 +1,846 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "renderer": {
+    "svg_png": "sharp 0.35.5 / librsvg 2.63.2 (preinstalled)",
+    "preview_browser": "Microsoft Edge / Chromium (headless, locally installed)",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1100
+      },
+      {
+        "width": 375,
+        "height": 900
+      }
+    ],
+    "network": "Single-file preview blocked all HTTP(S) requests; distributed CSS fixture used a temporary loopback-only server."
+  },
+  "scope": "Generated SVG/PNG assets, inline preview, and external CSS fixture only. Original JPEGs were read for color sampling and never transformed or included.",
+  "checks": [
+    {
+      "name": "assets/svg/bubble-base.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/bubble-base.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 280,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/bubble-base.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 55365,
+      "opaque_pixels": 211291
+    },
+    {
+      "name": "assets/svg/nameplate-base.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/nameplate-base.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 210,
+      "height": 105,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/nameplate-base.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 7387,
+      "opaque_pixels": 14128
+    },
+    {
+      "name": "assets/svg/dialogue-charcoal.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-charcoal.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-charcoal.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-charcoal.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        63,
+        61,
+        49,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-ash-beige.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-ash-beige.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-ash-beige.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-ash-beige.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        207,
+        201,
+        185,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-blue.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-blue.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-blue.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-blue.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        55,
+        140,
+        221,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-blue-gray.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-blue-gray.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-blue-gray.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-blue-gray.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        158,
+        188,
+        199,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-green.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-green.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-green.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-green.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        53,
+        153,
+        80,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-mint.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-mint.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-mint.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-mint.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        81,
+        206,
+        176,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-coral-red.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-coral-red.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-coral-red.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-coral-red.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        244,
+        78,
+        78,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-orange.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-orange.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-orange.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-orange.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        254,
+        133,
+        76,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-lavender-pink.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-lavender-pink.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-lavender-pink.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-lavender-pink.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        222,
+        153,
+        210,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-pink.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-pink.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-pink.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-pink.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        255,
+        159,
+        176,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-yellow.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-yellow.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-yellow.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-yellow.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        241,
+        206,
+        50,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-khaki.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-khaki.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-khaki.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-khaki.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        209,
+        201,
+        128,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-gray.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-gray.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-gray.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-gray.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        148,
+        144,
+        143,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-brown.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-brown.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-brown.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-brown.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        89,
+        58,
+        53,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-burgundy.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-burgundy.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-burgundy.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-burgundy.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        128,
+        64,
+        65,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/dialogue-rust.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/dialogue-rust.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 960,
+      "height": 340,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/dialogue-rust.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 102788,
+      "opaque_pixels": 221365
+    },
+    {
+      "name": "assets/png/dialogue-rust.png / body + tag fill",
+      "passed": true,
+      "body_rgba": [
+        255,
+        250,
+        230,
+        255
+      ],
+      "nameplate_rgba": [
+        190,
+        83,
+        49,
+        255
+      ]
+    },
+    {
+      "name": "assets/svg/option-short.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/option-short.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 350,
+      "height": 240,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/option-short.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 19781,
+      "opaque_pixels": 63432
+    },
+    {
+      "name": "assets/svg/option-wide.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/option-wide.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 440,
+      "height": 240,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/option-wide.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 21581,
+      "opaque_pixels": 83232
+    },
+    {
+      "name": "assets/svg/option-highlight.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/option-highlight.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 300,
+      "height": 32,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/option-highlight.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 2012,
+      "opaque_pixels": 7496
+    },
+    {
+      "name": "assets/svg/pointer.svg / pure vector",
+      "passed": true
+    },
+    {
+      "name": "assets/png/pointer.png / RGBA dimensions + transparent corners",
+      "passed": true,
+      "width": 54,
+      "height": 54,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "assets/png/pointer.png / alpha coverage",
+      "passed": true,
+      "transparent_pixels": 1956,
+      "opaque_pixels": 796
+    },
+    {
+      "name": "single-file preview / no external requests",
+      "passed": true,
+      "count": 0
+    },
+    {
+      "name": "single-file preview / 16 color choices",
+      "passed": true
+    },
+    {
+      "name": "desktop / no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "color switch / correct CSS fill",
+      "passed": true
+    },
+    {
+      "name": "name / editable text node",
+      "passed": true
+    },
+    {
+      "name": "body / flows and grows with content",
+      "passed": true,
+      "before_height": 218,
+      "after_height": 811.9375
+    },
+    {
+      "name": "options / selection changes",
+      "passed": true
+    },
+    {
+      "name": "375px mobile / no horizontal overflow",
+      "passed": true,
+      "viewport": 375,
+      "scroll_width": 375
+    },
+    {
+      "name": "375px mobile / long content no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "preview / no JS errors",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "name": "distributed CSS / relative SVG masks load",
+      "passed": true,
+      "responses": [
+        {
+          "url": "http://loopback/fixture.html",
+          "status": 200
+        },
+        {
+          "url": "http://loopback/tokens.css",
+          "status": 200
+        },
+        {
+          "url": "http://loopback/components.css",
+          "status": 200
+        },
+        {
+          "url": "http://loopback/assets/svg/bubble-base.svg",
+          "status": 200
+        },
+        {
+          "url": "http://loopback/assets/svg/option-wide.svg",
+          "status": 200
+        },
+        {
+          "url": "http://loopback/assets/svg/pointer.svg",
+          "status": 200
+        },
+        {
+          "url": "http://loopback/assets/svg/nameplate-base.svg",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "name": "distributed CSS / 375px no overflow",
+      "passed": true
+    }
+  ]
+}

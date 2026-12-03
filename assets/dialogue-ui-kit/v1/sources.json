@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "reference_author": "dorara",
+  "platform": "小红书 / Xiaohongshu",
+  "source_account_id": "942746568",
+  "source_post_url": null,
+  "source_post_url_note": "A canonical post URL was not supplied; no guessed post URL is recorded.",
+  "provided_materials": "9 user-supplied JPEG screenshots, viewed locally for reconstruction and sampling; original JPEGs are not distributed.",
+  "original_notice": "仅交流分享，禁止商用！！",
+  "usage_scope": "Non-commercial study and sharing only. Public repository availability does not grant commercial or unrestricted reuse rights.",
+  "attribution_note": "Game UI style is associated with Animal Crossing / Nintendo; dorara is the attributed reference post author, not identified as the owner of game IP. No affiliation or endorsement is claimed.",
+  "references": [
+    {
+      "id": "ref-1",
+      "dimensions": [
+        958,
+        1280
+      ],
+      "sha256": "4a21b6e14c046ef4fce001bafe0bf55682c41bd6d2f0829f5d7e02849a59cfca",
+      "file_label": "1-照片-1.jpg",
+      "role": "Introduction / game screenshot, excluded from asset extraction"
+    },
+    {
+      "id": "ref-2",
+      "dimensions": [
+        957,
+        1280
+      ],
+      "sha256": "e3d7531b73e7e190855e24a56554a29fa80d3270de59060b72602c26234c1d04",
+      "file_label": "2-照片-2.jpg",
+      "role": "Font notes / usage photo, excluded from asset extraction"
+    },
+    {
+      "id": "ref-3",
+      "dimensions": [
+        957,
+        1280
+      ],
+      "sha256": "552620c53251c2135b0c0c5d6d9483a930c0fd17ebcaed4bb24a28d011fb4c99",
+      "file_label": "3-照片-3.jpg",
+      "role": "Usage instructions and editor alternatives"
+    },
+    {
+      "id": "ref-4",
+      "dimensions": [
+        958,
+        1280
+      ],
+      "sha256": "10fb5effc1775dbcc25d0f2b1a08a75ddfc7e68ced4d7012030e1c45c527f2b4",
+      "file_label": "4-照片-4.jpg",
+      "role": "Charcoal nameplate, bubble, short and wide options"
+    },
+    {
+      "id": "ref-5",
+      "dimensions": [
+        958,
+        1280
+      ],
+      "sha256": "1e503a2ce4cc838e8a47a01c0b17f4050d6976838bb947aaa33940a91b08c4b7",
+      "file_label": "5-照片-5.jpg",
+      "role": "Three nameplate colors, bubble, four text-color swatches"
+    },
+    {
+      "id": "ref-6",
+      "dimensions": [
+        958,
+        1280
+      ],
+      "sha256": "0d72a5ecb06ec49ac167a646d7eece60ee2fec6a69d69047009f2b14525e2944",
+      "file_label": "6-照片-6.jpg",
+      "role": "Three nameplate colors, bubble, four text-color swatches"
+    },
+    {
+      "id": "ref-7",
+      "dimensions": [
+        958,
+        1280
+      ],
+      "sha256": "9f762f4508ce12d6df13486b72012ada8fa323e385ccf2ac6dc3a6de508e19d1",
+      "file_label": "7-照片-7.jpg",
+      "role": "Three nameplate colors, bubble, four text-color swatches"
+    },
+    {
+      "id": "ref-8",
+      "dimensions": [
+        958,
+        1280
+      ],
+      "sha256": "d30d9e3dc90767f1b4a892aa8bdefb9808423d3325600212a38eeec0c0fe4b2a",
+      "file_label": "8-照片-8.jpg",
+      "role": "Three nameplate colors, bubble, four text-color swatches"
+    },
+    {
+      "id": "ref-9",
+      "dimensions": [
+        958,
+        1280
+      ],
+      "sha256": "d8e1a8af32606cc2efa53ec7e657c44071d9e6c1cf6e5491dec77ac8ebce391f",
+      "file_label": "9-照片-9.jpg",
+      "role": "Three nameplate colors, bubble, four text-color swatches"
+    }
+  ],
+  "reconstruction": {
+    "method": "Hand-authored SVG paths and CSS masks based on visual inspection; PNG exports rendered only from newly authored SVG.",
+    "not_included": [
+      "Original reference images",
+      "Logo or character art",
+      "Reference watermarks",
+      "Font binaries",
+      "Third-party photographs"
+    ],
+    "sampling": "Read-only 21 × 21 RGB median patches from reference JPEGs; see palette.json."
+  }
+}

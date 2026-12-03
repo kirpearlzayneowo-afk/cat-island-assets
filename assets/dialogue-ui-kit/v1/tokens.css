@@ -1,0 +1,32 @@
+/* Approximate sRGB samples from user-supplied JPEG references. See palette.json. */
+:root {
+  --ac-tag-charcoal: #3F3D31;
+  --ac-tag-ash-beige: #CFC9B9;
+  --ac-tag-blue: #378CDD;
+  --ac-tag-blue-gray: #9EBCC7;
+  --ac-tag-green: #359950;
+  --ac-tag-mint: #51CEB0;
+  --ac-tag-coral-red: #F44E4E;
+  --ac-tag-orange: #FE854C;
+  --ac-tag-lavender-pink: #DE99D2;
+  --ac-tag-pink: #FF9FB0;
+  --ac-tag-yellow: #F1CE32;
+  --ac-tag-khaki: #D1C980;
+  --ac-tag-gray: #94908F;
+  --ac-tag-brown: #593A35;
+  --ac-tag-burgundy: #804041;
+  --ac-tag-rust: #BE5331;
+  --ac-bubble: #FFFAE6;
+  --ac-option: #FEED9F;
+  --ac-highlight: #FFC80C;
+  --ac-text: #786141;
+  --ac-item: #02B5CB;
+  --ac-person-green: #39BC30;
+  --ac-person-orange: #E4911B;
+  --ac-ink: #3F3D31;
+  --ac-accent-item-ink: #007686;
+  --ac-accent-person-green-ink: #286D24;
+  --ac-accent-person-orange-ink: #8C500C;
+  --ac-font-body: "Noto Sans SC", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --ac-font-name: var(--ac-font-body);
+}
