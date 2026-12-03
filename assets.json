@@ -148,6 +148,28 @@
       "height_px": 724,
       "size_bytes": 659278,
       "sha256": "47fbf153bc416099c2d661b06936c03502ff47584d2fa17ac4041dd75af72246"
+    },
+    {
+      "id": "icon-ragdoll-fish-png",
+      "label_zh": "重点色布偶猫与小鱼（原始 PNG）",
+      "path": "assets/cat-and-machine-island/icon-ragdoll-fish-v1/icon-ragdoll-fish.png",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/icon-ragdoll-fish-v1/icon-ragdoll-fish.png",
+      "mime_type": "image/png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 1728953,
+      "sha256": "b9bb65e82f4eaab5037e63e48a0ceaf1d73c3dc4666f911ecb1001c704c4f950"
+    },
+    {
+      "id": "icon-ragdoll-fish-avif",
+      "label_zh": "重点色布偶猫与小鱼（网页压缩版）",
+      "path": "assets/cat-and-machine-island/icon-ragdoll-fish-v1/icon-ragdoll-fish.avif",
+      "raw_url": "https://raw.githubusercontent.com/kirpearlzayneowo-afk/cat-island-assets/main/assets/cat-and-machine-island/icon-ragdoll-fish-v1/icon-ragdoll-fish.avif",
+      "mime_type": "image/avif",
+      "width_px": 1254,
+      "height_px": 1254,
+      "size_bytes": 30686,
+      "sha256": "9a5c49aaa248a845ca7415e21dbedcb1e06e96a7e143d99a4d8e853cb02e48d3"
     }
   ],
   "supporting_files": {
@@ -159,7 +181,9 @@
     "theme_css": "assets/cat-and-machine-island/day-night-v1/theme.css",
     "theme_js": "assets/cat-and-machine-island/day-night-v1/theme.js",
     "ribbon_readme": "assets/cat-and-machine-island/ribbon-v1/README.md",
-    "ribbon_prompt": "assets/cat-and-machine-island/ribbon-v1/prompt.txt"
+    "ribbon_prompt": "assets/cat-and-machine-island/ribbon-v1/prompt.txt",
+    "icon_ragdoll_fish_readme": "assets/cat-and-machine-island/icon-ragdoll-fish-v1/README.md",
+    "icon_ragdoll_fish_prompt": "assets/cat-and-machine-island/icon-ragdoll-fish-v1/prompt.md"
   },
   "provenance_zh": "标题、图标和日夜小岛由 Codex 内置 imagegen 生成；色卡以采样颜色绘制。各版本目录保留生成提示词和配色说明，用户原始参考截图不随仓库分发。 对话框组件为SVG/CSS重建，来源及非商用限制见其独立目录。",
   "collections": [

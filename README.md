@@ -52,3 +52,11 @@
 包含透明对话框、16 色姓名标签、黄色选项框及网页组件。按 dorara 分享的参考重建；来源与“禁止商用”说明见该目录，未分发原始截图或字体文件。
 
 ![16 色对话框总览](assets/dialogue-ui-kit/v1/overview.png)
+
+## 新增：重点色布偶猫与小鱼 Icon
+
+[原始 PNG](assets/cat-and-machine-island/icon-ragdoll-fish-v1/icon-ragdoll-fish.png) · [网页优化 AVIF](assets/cat-and-machine-island/icon-ragdoll-fish-v1/icon-ragdoll-fish.avif) · [原始生成提示词](assets/cat-and-machine-island/icon-ragdoll-fish-v1/prompt.md) · [素材说明](assets/cat-and-machine-island/icon-ragdoll-fish-v1/README.md)
+
+![布偶猫抱小鱼](assets/cat-and-machine-island/icon-ragdoll-fish-v1/icon-ragdoll-fish.png)
+
+保留 1254×1254 原始 PNG 和可选的网页压缩版，旧版素材不受影响。
